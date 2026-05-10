@@ -1,0 +1,1330 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89")
+	(paper "A4")
+	(title_block
+		(title "Orca Hana")
+		(date "2026-05-10")
+		(rev "B")
+		(company "funcoolgarage.net")
+		(comment 1 "PIC18(L)F45K50 module board")
+		(comment 2 "12MHz external crystal")
+		(comment 3 "USB-C receptacle, UART, ICSP pinout, I/O pinouts")
+		(comment 4 "3.3V or 5V VDD, external 5V or USB 5V configurable.")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 46.99 45.72)
+		(end 250.19 146.05)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ff3bf41b-99ba-415c-b31c-2bf97a7d0845")
+	)
+	(bus
+		(pts
+			(xy 128.27 110.49) (xy 170.18 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bee93bf-d93f-4c78-b657-a5c0dad72cae")
+	)
+	(bus
+		(pts
+			(xy 128.27 101.6) (xy 170.18 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e5633f8-48f7-436a-8bc0-e74f76fda415")
+	)
+	(bus
+		(pts
+			(xy 128.27 92.71) (xy 170.18 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d723d65-835c-46f5-b68e-ad48ad7f6047")
+	)
+	(bus
+		(pts
+			(xy 128.27 83.82) (xy 170.18 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0424ddb-cefa-4720-849a-6ff274f95f82")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 246.38 138.43 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "046be081-2f2b-4359-b202-00c5a71d628a")
+		(property "Reference" "#PWR046"
+			(at 246.38 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01144bf1-dca8-431a-8061-87d4e6bd4185")
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 50.8 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d546c8e-c4c2-48e3-a8d3-ab3129e884b1")
+		(property "Reference" "H1"
+			(at 53.34 48.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 53.34 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm_Pad"
+			(at 50.8 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 50.8 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27b398c1-bf23-4449-becb-cbc1646ec3e2")
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 138.43 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "194b7368-0000-495c-a925-e9ebe2adbc73")
+		(property "Reference" "#PWR045"
+			(at 50.8 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 50.8 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "312348ff-c0c4-456d-a267-570a3a479e41")
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 246.38 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1aeb3d70-268d-490d-b15a-70b476e1925f")
+		(property "Reference" "H2"
+			(at 240.538 48.006 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 226.06 50.546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm_Pad"
+			(at 246.38 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 246.38 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b17952bf-cc69-413c-bafd-81261f40ac3c")
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 50.8 140.97 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24efd96b-33c4-4b8c-8b87-9f24571e655a")
+		(property "Reference" "H3"
+			(at 53.34 143.5101 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 53.34 140.9701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm_Pad"
+			(at 50.8 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 50.8 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9e02d19-575a-4e92-8a6a-a7663aa039a6")
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 246.38 140.97 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a60e4992-2999-451e-98ef-53d7e40c2b99")
+		(property "Reference" "H4"
+			(at 240.538 143.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 226.06 141.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm_Pad"
+			(at 246.38 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 246.38 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "268f9964-e8da-4387-91d6-4c9850b82815")
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac8f213e-69a6-428a-ab2d-422954f4f55a")
+		(property "Reference" "#PWR043"
+			(at 50.8 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 50.8 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd20a97b-73cf-431c-b443-476b89137bd2")
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 246.38 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e395c96e-8823-40ea-9e06-70aa2260cd4e")
+		(property "Reference" "#PWR044"
+			(at 246.38 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 246.38 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 246.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 246.38 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a454e854-f89c-46c3-a05f-b5e392882d97")
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 71.12)
+		(size 55.88 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "03eaba0f-4cb4-49ac-a445-0f03982f9a2a")
+		(property "Sheetname" "PIC18LF45K50 CORE (page 3)"
+			(at 72.39 70.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PIC18LF45K50_CORE.kicad_sch"
+			(at 72.39 122.5046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ICSP{pg_pins}" bidirectional
+			(at 128.27 83.82 0)
+			(uuid "f14c47d8-74d0-4e53-94eb-c7bd89a4bf69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IO{io_pins}" bidirectional
+			(at 128.27 110.49 0)
+			(uuid "0b43cb05-40af-4885-a4ef-4107555c239f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART{uart_pins}" bidirectional
+			(at 128.27 92.71 0)
+			(uuid "1f687175-6187-46d2-a2ef-a7a210c32650")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB{usb_pins}" bidirectional
+			(at 128.27 101.6 0)
+			(uuid "feecad1c-7076-43e3-848e-2404ba4071a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 170.18 71.12)
+		(size 54.61 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f8b7cb7f-3e60-4941-b1e3-463c3b3db0b1")
+		(property "Sheetname" "IO Connectors"
+			(at 170.18 70.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IO_Connectors.kicad_sch"
+			(at 170.18 121.2346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ICSP{pg_pins}" bidirectional
+			(at 170.18 83.82 180)
+			(uuid "aeff25a0-e325-425d-b1f3-036208625188")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IO{io_pins}" bidirectional
+			(at 170.18 110.49 180)
+			(uuid "402e259d-7b75-4e1c-a929-7c4ed91f9866")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART{uart_pins}" bidirectional
+			(at 170.18 92.71 180)
+			(uuid "775058c6-54f9-4d02-994c-ada50bd52020")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB{usb_pins}" bidirectional
+			(at 170.18 101.6 180)
+			(uuid "eaa15718-1926-487a-b193-b3b9c8e7a4f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "orca-hana"
+				(path "/a8fcfea7-a97e-4bc8-8a83-9e04e6cb1c89"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "fcg_schematic_template.kicad_wks")
+			(type worksheet)
+			(data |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|
+			)
+			(checksum "B1648589D7DD93E4C8F4A15AE0556EA7")
+		)
+	)
+)

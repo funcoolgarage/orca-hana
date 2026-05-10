@@ -1,0 +1,37 @@
+# Orca Hana Git ignore rules
+
+# KiCad project local settings
+*.kicad_prl
+*.kicad_pro-bak
+fp-info-cache
+
+# KiCad cache
+*-cache.lib
+*.kicad_sym
+fp-info-cache
+
+# Autosave and backup files
+_autosave-*
+*.bak
+*.tmp
+*.lck
+*~
+.~*
+
+# Python cache
+__pycache__/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# History folder
+.history/
+
+# Editor folders
+.vscode/
+.idea/
+
+# Temporary files
+*.swp
+*.swo

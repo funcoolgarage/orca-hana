@@ -1,0 +1,336 @@
+(footprint "Molex-22-16-2050"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Through hole straight pin header, 1x06, 2.54mm pitch, single row")
+	(tags "Through hole pin header THT 1x06 2.54mm single row")
+	(property "Reference" "REF**"
+		(at -3.2512 -2.032 0)
+		(layer "F.SilkS")
+		(uuid "3822113d-2f65-49fb-b5ea-e45113188788")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Molex-22-16-2050"
+		(at 1.0922 14.986 0)
+		(layer "F.Fab")
+		(uuid "f7b0355d-fba9-4156-9d1a-57c0a95357aa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f7608e2-3066-4924-9b06-c760facf5018")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16641eef-c424-4f69-a446-99ccea809a0e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.65 -1.35)
+		(end -4.65 14.05)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fd4da007-9a25-44fe-a086-b8269a977e93")
+	)
+	(fp_line
+		(start -4.65 -1.35)
+		(end 1.4 -1.35)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6a7336c1-5ff0-4ce8-8374-d36b5b08ffe5")
+	)
+	(fp_line
+		(start -4.65 14.05)
+		(end 1.4 14.05)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fad433bb-11bb-4f0b-9623-d141179ea5b6")
+	)
+	(fp_line
+		(start 1.4 -1.35)
+		(end 1.4 14.05)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc0edd70-b412-4fd8-af7c-eda0dcb8269b")
+	)
+	(fp_poly
+		(pts
+			(xy -3.25 -0.508) (xy -3.25 0.508) (xy -4.012 0)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "c5d9e038-5576-4472-8de2-cfa1da730bd6")
+	)
+	(fp_line
+		(start -1.1 -1.1)
+		(end -1.1 13.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "90496338-f020-4b2e-81c7-78fce8793fe1")
+	)
+	(fp_line
+		(start -1.1 13.8)
+		(end 1.1 13.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf49ef81-7b37-4a8f-8a36-d084cb5edc99")
+	)
+	(fp_line
+		(start 1.1 -1.1)
+		(end -1.1 -1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "29f76e0f-bcae-4ee9-83b0-6305b7f7e657")
+	)
+	(fp_line
+		(start 1.1 13.8)
+		(end 1.1 -1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "caf6542a-588b-40b4-a751-533ecf8c57c5")
+	)
+	(fp_line
+		(start -6.63 -1.22)
+		(end 1.27 -1.22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6bf866d6-3876-4242-ab9a-a1017cc5980d")
+	)
+	(fp_line
+		(start -6.63 13.92)
+		(end -6.63 -1.22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dc6b9259-200c-494e-970a-df6b603dcf04")
+	)
+	(fp_line
+		(start 1.27 -1.22)
+		(end 1.27 13.92)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a64cce0c-3795-4735-8e2c-f9c65d0ea4b2")
+	)
+	(fp_line
+		(start 1.27 13.92)
+		(end -6.63 13.92)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "86ebeb93-fb7a-4bef-b9c2-40c70b2f9248")
+	)
+	(fp_text user "1"
+		(at 2.032 0.508 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "108af8bd-ab56-4604-9e3b-3cd49b9abee3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "2"
+		(at 2.032 3.048 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8c76b87e-1c46-47b2-bd67-6bf8a21a2323")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "4"
+		(at 1.905 8.255 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b3b1ca1d-7177-400c-ae23-41bc1d2d5757")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "6"
+		(at 2.032 13.335 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b56798ff-9f54-4684-bbdb-e99ca41dde0b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "3"
+		(at 2.032 5.715 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cd4234fb-80ab-49db-b60b-fe0f93245ff0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "5"
+		(at 2.032 10.795 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "de139288-246f-4b46-a88c-f7e6fb86c878")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 6.35 90)
+		(layer "F.Fab")
+		(uuid "4a5456a2-78a2-4601-86c1-b247bedb8060")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "59f270e6-86b6-4035-8ef2-eecbf66ef4ae")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1c4d5808-bfa5-4509-b269-99ed75f4dfe4")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5.08)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "77d6b005-9dd9-4919-890c-7128c9f83f08")
+	)
+	(pad "4" thru_hole circle
+		(at 0 7.62)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d14a6064-8091-44c6-8566-1d02b2cdc130")
+	)
+	(pad "5" thru_hole circle
+		(at 0 10.16)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ed75edfa-595e-4d74-b13f-ee10f9bbf103")
+	)
+	(pad "6" thru_hole circle
+		(at 0 12.7)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7c17c73b-03b2-40f6-b2e7-197762102bd0")
+	)
+	(embedded_fonts no)
+	(model "Z:/work/3D models/022162060.STP"
+		(offset
+			(xyz -3.125 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)
